@@ -1,0 +1,2 @@
+# junction to .agents/skills; without this Git lists every skill file twice
+/.claude/skills
